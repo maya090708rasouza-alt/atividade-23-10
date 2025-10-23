@@ -1,0 +1,33 @@
+body{
+    font-family: sans-serif;
+    margin:20px;
+    background-color: rgb(249, 249, 249);
+}
+h1{ 
+    color: black;
+    text-align: center;
+}
+h2{ 
+    color: black;
+    text-align: center;
+} 
+ .may{ 
+    color: rgb(237, 27, 27);
+    text-align: center;
+  }
+  .ay{
+    color: black;
+    text-align: center;
+  }
+  .verde{
+    color: rgb(7, 120, 34);
+    text-align: center;
+  }
+  .azul{ 
+    color: blue;
+    text-align: center;
+  }
+  .ay{
+    color: black;
+    text-align: center;
+  }
